@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PostToolUse": [{
+      "matcher": "Edit|Write",
+      "hooks": [{
+        "type": "command",
+        "command": "\"$(git rev-parse --show-toplevel)\"/scripts/ruff_gate.sh",
+        "commandWindows": "bash.exe \"$(git rev-parse --show-toplevel)/scripts/ruff_gate.sh\""
+      }]
+    }]
+  }
+}
